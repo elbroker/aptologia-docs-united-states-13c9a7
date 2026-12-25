@@ -1,0 +1,12 @@
+# 125 Luxury Apartments for Rent in Lakewood, CO (from $2,637)
+
+> Luxury Apartments for Rent in Lakewood, CO: 125 listings, from $2,637. Median $2,930/mo. Prices in USD per month. Figures from active listings, without…
+
+## Key findings
+
+1. What is the median rent of luxury apartments for rent in Lakewood, CO? There are 125 luxury apartments for rent in Lakewood, CO today. The median rent is $2,930 per month; 8 in 10 are between $2,672 and $3,600. Per sq ft: $2.10.
+2. How many luxury apartments for rent in Lakewood, CO are there? 125 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/lakewood-co/luxury](https://www.aptologia.com/us/rent/lakewood-co/luxury)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
